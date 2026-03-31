@@ -1,0 +1,7 @@
+$ErrorActionPreference = "Stop"
+New-Item -ItemType Directory -Force -Path "libs"
+Write-Host "Downloading occt-import-js.js..."
+Invoke-WebRequest -Uri "https://unpkg.com/occt-import-js@0.0.22/dist/occt-import-js.js" -OutFile "libs\occt-import-js.js"
+Write-Host "Downloading occt-import-js.wasm..."
+Invoke-WebRequest -Uri "https://unpkg.com/occt-import-js@0.0.22/dist/occt-import-js.wasm" -OutFile "libs\occt-import-js.wasm"
+Write-Host "Done downloading STEP parser libraries."

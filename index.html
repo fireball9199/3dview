@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>XREAL WebXR Viewer</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+          "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+        }
+      }
+    </script>
+    <script type="module" src="main.js"></script>
+</head>
+<body>
+    <div id="ui-container" class="glass-panel">
+        <h1>XREAL AR/VR Viewer</h1>
+        <p>Drop your .STL, .3MF, or .STEP files here</p>
+        
+        <label for="file-input" id="drop-zone" class="drop-zone">
+            Click to Browse or Drag & Drop
+        </label>
+        <input type="file" id="file-input" accept=".stl,.3mf,.step,.stp" style="display: none;">
+        
+        <div class="xr-toggles">
+          <label>XR Mode:</label>
+          <select id="xr-mode">
+            <option value="ar">Immersive AR (Passthrough)</option>
+            <option value="vr">Immersive VR (Enclosed)</option>
+          </select>
+        </div>
+        <div id="xr-button-container"></div>
+    </div>
+    
+    <div id="loading" class="hidden">Parsing Geometry... Please wait.</div>
+</body>
+</html>

@@ -1,0 +1,97 @@
+body {
+    margin: 0;
+    overflow: hidden;
+    font-family: 'Inter', sans-serif;
+    background: linear-gradient(135deg, #0a0a0a, #1a1a1a);
+    color: white;
+}
+.glass-panel {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 0 25px 50px rgba(0,0,0,0.5);
+    border-radius: 24px;
+    padding: 40px;
+    text-align: center;
+    width: 90%;
+    max-width: 500px;
+    z-index: 10;
+    transition: opacity 0.3s ease;
+}
+h1 {
+    margin-top: 0;
+    font-weight: 800;
+    background: linear-gradient(45deg, #ff00cc, #3333ff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+.drop-zone {
+    display: block;
+    border: 2px dashed rgba(255, 255, 255, 0.3);
+    border-radius: 12px;
+    padding: 60px 20px;
+    margin: 30px 0;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-weight: 600;
+}
+.drop-zone:hover, .drop-zone.hover {
+    background: rgba(255, 255, 255, 0.1);
+    border-color: #ff00cc;
+}
+.xr-toggles {
+    margin-bottom: 20px;
+}
+select {
+    background: rgba(0,0,0,0.5);
+    color: white;
+    border: 1px solid rgba(255,255,255,0.2);
+    padding: 8px 16px;
+    border-radius: 8px;
+    margin-left: 10px;
+    font-family: 'Inter', sans-serif;
+}
+#xr-button-container {
+    height: 60px; /* Preallocate space so layout doesn't jump */
+}
+/* Style the webxr button dynamically injected by Three.js */
+#xr-button-container button {
+    position: relative !important;
+    left: auto !important;
+    bottom: auto !important;
+    transform: none !important;
+    margin: 0 auto;
+    border-radius: 8px !important;
+    background: #fff !important;
+    color: #000 !important;
+    font-weight: 600 !important;
+    font-family: 'Inter', sans-serif !important;
+    padding: 12px 24px !important;
+    cursor: pointer;
+    border: none;
+}
+#xr-button-container button:hover {
+    background: #eee !important;
+}
+
+#loading {
+    position: absolute;
+    bottom: 30px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: rgba(0,0,0,0.8);
+    padding: 15px 30px;
+    border-radius: 30px;
+    z-index: 20;
+    font-weight: 600;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255,255,255,0.1);
+}
+.hidden {
+    display: none !important;
+}
